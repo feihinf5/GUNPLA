@@ -1,15 +1,12 @@
 # MGSD
 * MGSD 00 Raiser 6050円 202703
   * https://bandai-hobby.net/item/01_7379/
-
 * ~MGSD WING GUNDAM ZERO EW[STRUCTURAL COATING/BLACK] 12100円 202611~
   * https://p-bandai.com/sg/item/A2845076001
-
-MGSD Kshatriya 7700円 20260926
-https://bandai-hobby.net/item/01_7135/
-
-~MGSD The Gundam Base Limited Wing Gundam Zero EW [Clear Color] 5280円 20260718~
-~https://bandai-hobby.net/item/01_7308/~
+* MGSD Kshatriya 7700円 20260926
+  * https://bandai-hobby.net/item/01_7135/
+* ~MGSD The Gundam Base Limited Wing Gundam Zero EW [Clear Color] 5280円 20260718~
+  * https://bandai-hobby.net/item/01_7308/
 
 ~MGSD Gundam Barbatos [Solid Clear] Prize C 20260425~
 ~https://1kuji.com/products/gundam_orphans~
