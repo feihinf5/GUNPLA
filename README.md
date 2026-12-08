@@ -3,7 +3,7 @@
   * https://bandai-hobby.net/item/01_7379/
 
 * ~MGSD WING GUNDAM ZERO EW[STRUCTURAL COATING/BLACK] 12100円 202611~
- * https://p-bandai.com/sg/item/A2845076001
+  * https://p-bandai.com/sg/item/A2845076001
 
 MGSD Kshatriya 7700円 20260926
 https://bandai-hobby.net/item/01_7135/
